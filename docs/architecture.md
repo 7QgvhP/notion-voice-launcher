@@ -4,9 +4,7 @@
 
 ```mermaid
 flowchart LR
-    A[電源ボタン2回押し] --> L
-    B[Essential Key<br/>Key Mapper 経由] --> L
-    C[Ear のジェスチャー<br/>ASSIST] --> L
+    A[起動<br/>LAUNCHER / ASSIST] --> L
     L[LauncherActivity<br/>Theme.NoDisplay] -- "OPEN_NOTION_AI<br/>input_mode=voice" --> N[Notion<br/>notion.id]
     L -. Notion が見つからない .-> T[トースト表示]
 ```

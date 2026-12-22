@@ -3,7 +3,7 @@
 コミットの書式、バージョン、タグ、CHANGELOG の規約（全プロジェクト共通）は、ここには書かない。このファイルは、このリポジトリ固有の事実だけを書く。
 
 ## 概要
-Nothing Phone (4a) のジェスチャーから、Notion AI の音声入力モードを直接起動する Android の中継アプリ。画面を持たず、起動と同時に Notion へインテントを送って終了する。
+起動すると、Notion AI の音声入力モードを直接開く Android の中継アプリ。画面を持たず、起動と同時に Notion へインテントを送って終了する。
 
 ## 技術スタックと主要ディレクトリ
 - Java / Android（minSdk 26、targetSdk 35）。Gradle は使わず、Android SDK のツールを `build.ps1` から直接呼ぶ。

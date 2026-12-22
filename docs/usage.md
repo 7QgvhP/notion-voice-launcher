@@ -20,7 +20,7 @@ adb install -r build\notion-voice-launcher.apk
 
 ## 基本的な使い方
 
-アプリ一覧の「Notion 音声入力」をタップすると、Notion AI が音声入力モードで開く。実際の用途は、下記のトリガーへの割り当て。
+アプリ一覧の「Notion 音声入力」をタップすると、Notion AI が音声入力モードで開く。
 
 Notion 側が音声入力モードに対応しているかは、このアプリを使わずに次で確認できる。
 
@@ -30,33 +30,11 @@ adb shell am start -a notion.local.id.OPEN_NOTION_AI --es input_mode voice
 
 ## ユースケース別の手順
 
-### 電源ボタン2回押しで起動する
-
-設定 → 特別な機能 → ジェスチャー → 電源ボタンを2回押す → アプリ →「Notion 音声入力」
-
-### Essential Key で起動する
-
-純正のリマップ機能がないため、ADB で Essential Space を無効化したうえで、Key Mapper 等からこのアプリを起動する。
-
-```
-adb shell pm disable-user --user 0 com.nothing.ntessentialspace
-adb shell pm disable-user --user 0 com.nothing.ntessentialrecorder
-```
-
-元に戻す場合は、`pm enable` を実行して端末を再起動する。
-
-### Nothing Ear (open) で起動する
-
-1. Nothing X で「ダブルピンチ＆ホールド」に**ボイスアシスタント**を割り当てる。
-2. 設定 → アプリ → 既定のアプリ → デジタルアシスタントアプリ で、このアプリを選ぶ。
-
-Nothing X の「Voice AI → ChatGPT」は ChatGPT アプリ固定のため、差し替えられない。
-
 ### ロック中でも解除操作なしで音声入力まで到達する
 
 アプリ側ではロック解除を省略できない（[ADR 0005](adr/0005-do-not-bypass-keyguard.md)）。
-Android の Smart Lock（設定 → セキュリティとプライバシー → 追加のセキュリティ設定 → 拡張ロック解除）で、「信頼できるデバイス」に Ear (open) を登録するか、「信頼できる場所」を設定する。
-ロックが信頼状態の間は、電源ボタン2回押しだけで音声入力モードまで到達する。
+Android の Smart Lock（設定 → セキュリティとプライバシー → 追加のセキュリティ設定 → 拡張ロック解除）で、「信頼できるデバイス」を登録するか、「信頼できる場所」を設定する。
+ロックが信頼状態の間は、このアプリを起動するだけで音声入力モードまで到達する。
 
 ## よくあるエラーと対処
 

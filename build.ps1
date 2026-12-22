@@ -9,8 +9,8 @@
 $ErrorActionPreference = "Stop"
 
 # ==== ここだけを更新する ====
-$versionCode = 13
-$versionName = "1.1.9"
+$versionCode = 14
+$versionName = "1.1.10"
 
 # ==== ビルド設定 ====
 $minSdk    = 26

@@ -1,8 +1,8 @@
 # Notion 音声入力ランチャー
 
-Nothing Phone (4a) のジェスチャーから、Notion AI の音声入力モードを直接起動する Android の中継アプリ。
+起動すると、Notion AI の音声入力モードを直接開く Android の中継アプリ。
 
-- バージョン: 1.1.9
+- バージョン: 1.1.10
 
 ## 概要
 
@@ -13,7 +13,6 @@ Notion AI の音声入力モードは、extra（`input_mode=voice`）付きの�
 ## 主な機能
 
 - 起動と同時に、Notion AI を音声入力モードで開く
-- 電源ボタン2回押し、Essential Key（Key Mapper 等を経由）、デジタルアシスタント枠（Nothing Ear (open) のジェスチャー）から起動できる
 - Notion が見つからない場合は、エラーをトースト表示する
 
 ## クイックスタート
@@ -25,14 +24,12 @@ powershell -File build.ps1
 adb install -r build\notion-voice-launcher.apk
 ```
 
-端末側の設定（トリガーの割り当て）は [docs/usage.md](docs/usage.md) を参照。
-
 ## ドキュメント
 
 | ファイル | 内容 |
 |---|---|
 | [docs/spec.md](docs/spec.md) | 仕様（何をするか） |
-| [docs/usage.md](docs/usage.md) | 使用方法（インストール、トリガーの割り当て、トラブル対処） |
+| [docs/usage.md](docs/usage.md) | 使用方法（インストール、トラブル対処） |
 | [docs/architecture.md](docs/architecture.md) | 設計（どう作っているか） |
 | [docs/development.md](docs/development.md) | 開発者向けガイド（ビルド環境、リリース手順） |
 | [docs/configuration.md](docs/configuration.md) | 設定リファレンス（環境変数、ビルド設定） |
